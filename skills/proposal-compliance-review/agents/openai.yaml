@@ -1,0 +1,4 @@
+interface:
+  display_name: "proposal-compliance-review: 제안서 준수검토"
+  short_description: "ODA 제안서의 제출요건과 근거 누락을 최종 점검함"
+  default_prompt: "$proposal-compliance-review를 사용하여 이 제안서 묶음의 제출 적합성과 미해결 위험을 검토해 줘."

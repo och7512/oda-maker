@@ -1,0 +1,4 @@
+interface:
+  display_name: "oda-midterm-evaluation-proposal: ODA 중간평가 제안서"
+  short_description: "ODA 중간평가 기술제안서를 평가 중심으로 설계함"
+  default_prompt: "$oda-midterm-evaluation-proposal을 사용하여 이 제안요청서와 사업자료를 기반으로 중간평가 기술제안서를 작성해 줘."

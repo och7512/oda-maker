@@ -1,0 +1,4 @@
+interface:
+  display_name: "oda-rfp-extract: ODA 제안요청서 추출"
+  short_description: "ODA 입찰 요구사항과 근거를 체계적으로 추출함"
+  default_prompt: "$oda-rfp-extract를 사용하여 이 ODA 제안요청서의 요구사항과 근거표를 작성해 줘."
